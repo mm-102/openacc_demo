@@ -1,0 +1,19 @@
+[
+  {
+    "label": "CMake: Build All (debug)",
+    "command": "cmake",
+    "args": ["--workflow", "--preset", "debug"],
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "CMake: Build All (release)",
+    "command": "cmake",
+    "args": ["--workflow", "--preset", "release"],
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "sys: Profile current file (Release)",
+    "command": "TYPE=release TARGET=$ZED_STEM make",
+    "cwd": "$ZED_WORKTREE_ROOT"
+  }
+]
